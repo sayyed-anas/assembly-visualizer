@@ -1,0 +1,7 @@
+@"
+node_modules/
+build/
+*.jar
+*.class
+.env
+"@ | Set-Content .gitignore
